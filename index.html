@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lumen Drift — Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(160deg, #0c0a1e 0%, #0a0d1f 50%, #080a18 100%);
+      color: #ccc8ff;
+      min-height: 100vh;
+      padding: 48px 20px 80px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+    .app-icon {
+      width: 52px;
+      height: 52px;
+      background: linear-gradient(135deg, #1a1840, #26204a);
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      flex-shrink: 0;
+      border: 1px solid #3a3070;
+    }
+    .header-text h1 {
+      font-size: 22px;
+      font-weight: 600;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+    .header-text p {
+      font-size: 13px;
+      color: #6060a0;
+      margin-top: 2px;
+    }
+
+    /* Badge updated */
+    .badge {
+      display: inline-block;
+      background: #1a1840;
+      border: 1px solid #2a2460;
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 12px;
+      color: #6060a0;
+      margin-bottom: 32px;
+    }
+
+    /* Section */
+    .section {
+      margin-bottom: 32px;
+    }
+    .section h2 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #bbb0ff;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .section p, .section li {
+      font-size: 15px;
+      color: #9090c0;
+      line-height: 1.7;
+    }
+    .section ul {
+      list-style: none;
+      padding: 0;
+    }
+    .section ul li {
+      padding-left: 18px;
+      position: relative;
+      margin-bottom: 6px;
+    }
+    .section ul li::before {
+      content: "·";
+      position: absolute;
+      left: 4px;
+      color: #5b4f9e;
+      font-size: 18px;
+      line-height: 1.4;
+    }
+
+    /* Divider */
+    hr {
+      border: none;
+      border-top: 1px solid #1e1c38;
+      margin: 28px 0;
+    }
+
+    /* Contact card */
+    .contact-card {
+      background: #12102a;
+      border: 1px solid #2a2460;
+      border-radius: 18px;
+      padding: 20px 22px;
+      margin-top: 8px;
+    }
+    .contact-card h2 {
+      font-size: 14px;
+      font-weight: 600;
+      color: #bbb0ff;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .contact-card p {
+      font-size: 14px;
+      color: #9090c0;
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+    .email-link {
+      display: inline-block;
+      color: #d0c8ff;
+      font-weight: 500;
+      font-size: 15px;
+      text-decoration: none;
+      border-bottom: 1px solid #3a3070;
+      padding-bottom: 1px;
+    }
+    .email-link:hover { border-color: #bbb0ff; color: #fff; }
+
+    /* Footer */
+    .footer {
+      margin-top: 56px;
+      text-align: center;
+      font-size: 12px;
+      color: #3a3460;
+    }
+
+    /* Language switcher */
+    .lang-switcher {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 36px;
+    }
+    .lang-btn {
+      background: #12102a;
+      border: 1px solid #2a2460;
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 13px;
+      color: #6060a0;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .lang-btn.active, .lang-btn:hover {
+      background: #1a1840;
+      border-color: #5b4f9e;
+      color: #d0c8ff;
+    }
+
+    /* Language sections */
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <div class="app-icon">🌙</div>
+      <div class="header-text">
+        <h1>Lumen Drift</h1>
+        <p>by Lume Labs App</p>
+      </div>
+    </div>
+
+    <!-- Language switcher -->
+    <div class="lang-switcher">
+      <button class="lang-btn active" onclick="switchLang('en')">English</button>
+      <button class="lang-btn" onclick="switchLang('it')">Italiano</button>
+      <button class="lang-btn" onclick="switchLang('de')">Deutsch</button>
+    </div>
+
+    <!-- ── ENGLISH ── -->
+    <div class="lang-section active" id="lang-en">
+      <div class="badge">Last updated: June 2026</div>
+
+      <div class="section">
+        <h2>Overview</h2>
+        <p>Lumen Drift is designed to respect your privacy. We do not collect, transmit or sell any personal data. Your information stays on your device.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Data stored on your device</h2>
+        <p>The app stores the following data locally, only on your device:</p>
+        <ul>
+          <li>Session history (date, duration, stars collected, constellations traced)</li>
+          <li>Sleep journal entries (emotions before/after sessions, if enabled)</li>
+          <li>App preferences (reminder time, night mode, journal toggle)</li>
+        </ul>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>No remote servers</h2>
+        <p>None of your session data or journal entries is sent to any server. Lumen Drift works entirely offline. The only external connection is through Google Play for in-app purchases.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>In-app purchases</h2>
+        <p>Donations to support development are processed by Google Play Billing. We do not access or store your payment details. Google's Privacy Policy applies to all payment transactions: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Permissions</h2>
+        <ul>
+          <li><strong style="color:#d0c8ff">Notifications</strong> — used only for optional bedtime reminders you configure. You can revoke this at any time.</li>
+          <li><strong style="color:#d0c8ff">Vibration</strong> — used for haptic feedback during sessions. No data is collected.</li>
+        </ul>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Deleting your data</h2>
+        <p>All data is stored locally in the app's private storage. You can delete everything by uninstalling the app. There is no account to delete and no server-side data to request removal of.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Changes to this policy</h2>
+        <p>We may update this Privacy Policy to reflect changes in the app. The date at the top will always show when it was last revised. Continued use of the app after changes implies acceptance.</p>
+      </div>
+      <hr>
+
+      <div class="contact-card">
+        <h2>Contact</h2>
+        <p>For any privacy questions or concerns, please contact:</p>
+        <a class="email-link" href="mailto:lumestudio.app@gmail.com">lumestudio.app@gmail.com</a>
+      </div>
+    </div>
+
+    <!-- ── ITALIANO ── -->
+    <div class="lang-section" id="lang-it">
+      <div class="badge">Ultimo aggiornamento: giugno 2026</div>
+
+      <div class="section">
+        <h2>Panoramica</h2>
+        <p>Lumen Drift è progettata per rispettare la tua privacy. Non raccogliamo, trasmettiamo né vendiamo dati personali. Le tue informazioni rimangono sul tuo dispositivo.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Dati memorizzati sul dispositivo</h2>
+        <p>L'app memorizza localmente solo sul tuo dispositivo:</p>
+        <ul>
+          <li>Storico sessioni (data, durata, stelle raccolte, costellazioni tracciate)</li>
+          <li>Voci del diario del sonno (emozioni prima/dopo le sessioni, se attivo)</li>
+          <li>Preferenze dell'app (orario promemoria, modalità notte, diario)</li>
+        </ul>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Nessun server remoto</h2>
+        <p>Nessun dato di sessione o del diario viene inviato a server esterni. Lumen Drift funziona completamente offline. L'unica connessione esterna avviene tramite Google Play per gli acquisti in-app.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Acquisti in-app</h2>
+        <p>Le donazioni per supportare lo sviluppo sono gestite da Google Play Billing. Non accediamo né memorizziamo i tuoi dati di pagamento. Si applicano le Norme sulla Privacy di Google: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Permessi</h2>
+        <ul>
+          <li><strong style="color:#d0c8ff">Notifiche</strong> — utilizzate solo per i promemoria serali opzionali. Puoi revocare il permesso in qualsiasi momento.</li>
+          <li><strong style="color:#d0c8ff">Vibrazione</strong> — utilizzata per il feedback aptico durante le sessioni. Nessun dato viene raccolto.</li>
+        </ul>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Eliminazione dei dati</h2>
+        <p>Tutti i dati sono memorizzati localmente nello spazio privato dell'app. Puoi eliminarli tutti disinstallando l'app. Non esiste nessun account da eliminare e nessun dato lato server.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Modifiche a questa informativa</h2>
+        <p>Potremmo aggiornare questa informativa per riflettere modifiche all'app. La data in cima indica sempre l'ultima revisione. L'uso continuato dell'app implica l'accettazione delle modifiche.</p>
+      </div>
+      <hr>
+
+      <div class="contact-card">
+        <h2>Contatti</h2>
+        <p>Per domande o dubbi sulla privacy, contattaci a:</p>
+        <a class="email-link" href="mailto:lumestudio.app@gmail.com">lumestudio.app@gmail.com</a>
+      </div>
+    </div>
+
+    <!-- ── DEUTSCH ── -->
+    <div class="lang-section" id="lang-de">
+      <div class="badge">Zuletzt aktualisiert: Juni 2026</div>
+
+      <div class="section">
+        <h2>Überblick</h2>
+        <p>Lumen Drift respektiert deine Privatsphäre. Wir erheben, übertragen oder verkaufen keine personenbezogenen Daten. Deine Informationen bleiben auf deinem Gerät.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Lokal gespeicherte Daten</h2>
+        <p>Die App speichert folgende Daten lokal nur auf deinem Gerät:</p>
+        <ul>
+          <li>Sitzungsverlauf (Datum, Dauer, gesammelte Sterne, skizzierte Sternbilder)</li>
+          <li>Schlaftagebucheinträge (Emotionen vor/nach Sitzungen, wenn aktiviert)</li>
+          <li>App-Einstellungen (Erinnerungszeit, Nachtmodus, Tagebuch)</li>
+        </ul>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Keine externen Server</h2>
+        <p>Keine deiner Sitzungsdaten oder Tagebucheinträge werden an externe Server gesendet. Lumen Drift funktioniert vollständig offline. Die einzige externe Verbindung besteht über Google Play für In-App-Käufe.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>In-App-Käufe</h2>
+        <p>Spenden werden über Google Play Billing abgewickelt. Wir haben keinen Zugriff auf deine Zahlungsdaten. Es gilt die Datenschutzrichtlinie von Google: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Berechtigungen</h2>
+        <ul>
+          <li><strong style="color:#d0c8ff">Benachrichtigungen</strong> — nur für optionale Abend-Erinnerungen. Du kannst diese Berechtigung jederzeit widerrufen.</li>
+          <li><strong style="color:#d0c8ff">Vibration</strong> — für haptisches Feedback während Sitzungen. Es werden keine Daten erfasst.</li>
+        </ul>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Datenlöschung</h2>
+        <p>Alle Daten werden lokal im privaten Speicher der App gespeichert. Du kannst alles löschen, indem du die App deinstallierst. Es gibt kein Konto und keine serverseitigen Daten.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Änderungen dieser Richtlinie</h2>
+        <p>Wir können diese Datenschutzrichtlinie aktualisieren. Das Datum oben zeigt immer die letzte Überarbeitung. Die weitere Nutzung der App gilt als Zustimmung zu Änderungen.</p>
+      </div>
+      <hr>
+
+      <div class="contact-card">
+        <h2>Kontakt</h2>
+        <p>Für Fragen zum Datenschutz kontaktiere uns unter:</p>
+        <a class="email-link" href="mailto:lumestudio.app@gmail.com">lumestudio.app@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2026 Lume Labs App · Lumen Drift
+    </div>
+
+  </div>
+
+  <script>
+    function switchLang(lang) {
+      document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+      document.getElementById('lang-' + lang).classList.add('active');
+      event.target.classList.add('active');
+    }
+  </script>
+</body>
+</html>

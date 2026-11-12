@@ -194,11 +194,11 @@
 
     <!-- ── ENGLISH ── -->
     <div class="lang-section active" id="lang-en">
-      <div class="badge">Last updated: August 2026</div>
+      <div class="badge">Last updated: November 2026</div>
 
       <div class="section">
         <h2>Overview</h2>
-        <p>Lumen Drift is designed to respect your privacy. We do not collect, transmit or sell any personal data. Your information stays on your device.</p>
+        <p>Lumen Drift is designed to respect your privacy. Your sessions, journal and sleep data stay on your device and are never sold or shared. The only data that leaves the device is the anonymous diagnostic data described below.</p>
       </div>
       <hr>
 
@@ -215,13 +215,24 @@
 
       <div class="section">
         <h2>No remote servers</h2>
-        <p>None of your session data or journal entries is sent to any server. Lumen Drift works entirely offline. The only external connection is through Google Play for in-app purchases.</p>
+        <p>None of your session data or journal entries is sent to any server, and every feature works offline. The only external connections are Google Play for in-app purchases and the diagnostics services described below.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Diagnostics</h2>
+        <p>To understand how the app is used and to fix bugs, Lumen Drift uses two Google Firebase services:</p>
+        <ul>
+          <li><strong style="color:#d0c8ff">Firebase Analytics</strong> — anonymous usage statistics (for example app opens and screens viewed). The advertising ID is not used.</li>
+          <li><strong style="color:#d0c8ff">Firebase Crashlytics</strong> — when the app crashes, a technical report is sent (device model, Android version, app version, an installation identifier and the point in the code where the error occurred).</li>
+        </ul>
+        <p style="margin-top:10px">Neither service receives your sessions, your journal or your sleep data. You can turn off crash reports at any time in Settings.</p>
       </div>
       <hr>
 
       <div class="section">
         <h2>In-app purchases</h2>
-        <p>Donations to support development are processed by Google Play Billing. We do not access or store your payment details. Google's Privacy Policy applies to all payment transactions: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+        <p>Donations to support development and the PRO subscription are processed by Google Play Billing. We do not access or store your payment details. Your subscription status is kept on your device only, to unlock the corresponding features. Google's Privacy Policy applies to all payment transactions: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
       </div>
       <hr>
 
@@ -230,6 +241,7 @@
         <ul>
           <li><strong style="color:#d0c8ff">Notifications</strong> — used only for optional bedtime reminders you configure. You can revoke this at any time.</li>
           <li><strong style="color:#d0c8ff">Vibration</strong> — used for haptic feedback during sessions. No data is collected.</li>
+          <li><strong style="color:#d0c8ff">Physical activity</strong> — optional and off by default. If you turn on sleep duration tracking, Google Play services estimates when you fall asleep and wake up. Only the resulting duration in minutes is stored on your device, alongside the matching session. Nothing is sent anywhere, and turning the setting off stops the detection immediately.</li>
         </ul>
       </div>
       <hr>
@@ -261,11 +273,11 @@
 
     <!-- ── ITALIANO ── -->
     <div class="lang-section" id="lang-it">
-      <div class="badge">Ultimo aggiornamento: agosto 2026</div>
+      <div class="badge">Ultimo aggiornamento: novembre 2026</div>
 
       <div class="section">
         <h2>Panoramica</h2>
-        <p>Lumen Drift è progettata per rispettare la tua privacy. Non raccogliamo, trasmettiamo né vendiamo dati personali. Le tue informazioni rimangono sul tuo dispositivo.</p>
+        <p>Lumen Drift è progettata per rispettare la tua privacy. Sessioni, diario e dati sul sonno restano sul tuo dispositivo e non vengono mai venduti né condivisi. Gli unici dati che lasciano il dispositivo sono i dati diagnostici anonimi descritti più sotto.</p>
       </div>
       <hr>
 
@@ -282,21 +294,33 @@
 
       <div class="section">
         <h2>Nessun server remoto</h2>
-        <p>Nessun dato di sessione o del diario viene inviato a server esterni. Lumen Drift funziona completamente offline. L'unica connessione esterna avviene tramite Google Play per gli acquisti in-app.</p>
+        <p>Nessun dato di sessione o del diario viene inviato a server esterni, e tutte le funzioni sono disponibili offline. Le uniche connessioni esterne sono Google Play per gli acquisti in-app e i servizi di diagnostica descritti più sotto.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Diagnostica</h2>
+        <p>Per capire come viene usata l'app e correggere i bug, Lumen Drift usa due servizi di Google Firebase:</p>
+        <ul>
+          <li><strong style="color:#d0c8ff">Firebase Analytics</strong> — statistiche d'uso anonime (ad esempio aperture dell'app e schermate visualizzate). L'ID pubblicitario non viene usato.</li>
+          <li><strong style="color:#d0c8ff">Firebase Crashlytics</strong> — quando l'app si blocca viene inviato un rapporto tecnico (modello del dispositivo, versione di Android, versione dell'app, un identificativo dell'installazione e il punto del codice in cui è avvenuto l'errore).</li>
+        </ul>
+        <p style="margin-top:10px">Nessuno dei due servizi riceve le tue sessioni, il diario o i dati sul sonno. Puoi disattivare le segnalazioni di crash in qualsiasi momento dalle Impostazioni.</p>
       </div>
       <hr>
 
       <div class="section">
         <h2>Acquisti in-app</h2>
-        <p>Le donazioni per supportare lo sviluppo sono gestite da Google Play Billing. Non accediamo né memorizziamo i tuoi dati di pagamento. Si applicano le Norme sulla Privacy di Google: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+        <p>Le donazioni per supportare lo sviluppo e l'abbonamento PRO sono gestiti da Google Play Billing. Non accediamo né memorizziamo i tuoi dati di pagamento. Lo stato del tuo abbonamento resta solo sul dispositivo, per sbloccare le funzioni corrispondenti. Si applicano le Norme sulla Privacy di Google: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
       </div>
       <hr>
 
       <div class="section">
         <h2>Permessi</h2>
         <ul>
-          <li><strong style="color:#d0c8ff">Notifiche</strong> — utilizzate solo per i promemoria serali opzionali. Puoi revocare il permesso in qualsiasi momento.</li>
+          <li><strong style="color:#d0c8ff">Notifiche</strong> — utilizzate solo per i promemoria serali opzionali che configuri. Puoi revocare il permesso in qualsiasi momento.</li>
           <li><strong style="color:#d0c8ff">Vibrazione</strong> — utilizzata per il feedback aptico durante le sessioni. Nessun dato viene raccolto.</li>
+          <li><strong style="color:#d0c8ff">Attività fisica</strong> — facoltativo e disattivato di default. Se attivi il rilevamento della durata del sonno, Google Play Services stima quando ti addormenti e quando ti svegli. Sul dispositivo viene salvata solo la durata risultante in minuti, associata alla sessione corrispondente. Nulla viene inviato altrove e disattivando l'impostazione il rilevamento si interrompe subito.</li>
         </ul>
       </div>
       <hr>
@@ -328,11 +352,11 @@
 
     <!-- ── DEUTSCH ── -->
     <div class="lang-section" id="lang-de">
-      <div class="badge">Zuletzt aktualisiert: August 2026</div>
+      <div class="badge">Zuletzt aktualisiert: November 2026</div>
 
       <div class="section">
         <h2>Überblick</h2>
-        <p>Lumen Drift respektiert deine Privatsphäre. Wir erheben, übertragen oder verkaufen keine personenbezogenen Daten. Deine Informationen bleiben auf deinem Gerät.</p>
+        <p>Lumen Drift respektiert deine Privatsphäre. Sitzungen, Tagebuch und Schlafdaten bleiben auf deinem Gerät und werden niemals verkauft oder weitergegeben. Die einzigen Daten, die das Gerät verlassen, sind die unten beschriebenen anonymen Diagnosedaten.</p>
       </div>
       <hr>
 
@@ -349,21 +373,33 @@
 
       <div class="section">
         <h2>Keine externen Server</h2>
-        <p>Keine deiner Sitzungsdaten oder Tagebucheinträge werden an externe Server gesendet. Lumen Drift funktioniert vollständig offline. Die einzige externe Verbindung besteht über Google Play für In-App-Käufe.</p>
+        <p>Keine deiner Sitzungsdaten oder Tagebucheinträge werden an externe Server gesendet, und alle Funktionen sind offline verfügbar. Die einzigen externen Verbindungen sind Google Play für In-App-Käufe und die unten beschriebenen Diagnosedienste.</p>
+      </div>
+      <hr>
+
+      <div class="section">
+        <h2>Diagnose</h2>
+        <p>Um zu verstehen, wie die App genutzt wird, und um Fehler zu beheben, verwendet Lumen Drift zwei Dienste von Google Firebase:</p>
+        <ul>
+          <li><strong style="color:#d0c8ff">Firebase Analytics</strong> — anonyme Nutzungsstatistiken (zum Beispiel App-Starts und aufgerufene Bildschirme). Die Werbe-ID wird nicht verwendet.</li>
+          <li><strong style="color:#d0c8ff">Firebase Crashlytics</strong> — Bei einem Absturz wird ein technischer Bericht gesendet (Gerätemodell, Android-Version, App-Version, eine Installationskennung und die Stelle im Code, an der der Fehler auftrat).</li>
+        </ul>
+        <p style="margin-top:10px">Keiner der beiden Dienste erhält deine Sitzungen, dein Tagebuch oder deine Schlafdaten. Du kannst Absturzberichte jederzeit in den Einstellungen deaktivieren.</p>
       </div>
       <hr>
 
       <div class="section">
         <h2>In-App-Käufe</h2>
-        <p>Spenden werden über Google Play Billing abgewickelt. Wir haben keinen Zugriff auf deine Zahlungsdaten. Es gilt die Datenschutzrichtlinie von Google: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+        <p>Spenden zur Unterstützung der Entwicklung und das PRO-Abo werden über Google Play Billing abgewickelt. Wir haben keinen Zugriff auf deine Zahlungsdaten. Dein Abo-Status bleibt ausschließlich auf dem Gerät, um die entsprechenden Funktionen freizuschalten. Es gilt die Datenschutzrichtlinie von Google: <a class="email-link" href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
       </div>
       <hr>
 
       <div class="section">
         <h2>Berechtigungen</h2>
         <ul>
-          <li><strong style="color:#d0c8ff">Benachrichtigungen</strong> — nur für optionale Abend-Erinnerungen. Du kannst diese Berechtigung jederzeit widerrufen.</li>
+          <li><strong style="color:#d0c8ff">Benachrichtigungen</strong> — nur für optionale Abend-Erinnerungen, die du konfigurierst. Du kannst diese Berechtigung jederzeit widerrufen.</li>
           <li><strong style="color:#d0c8ff">Vibration</strong> — für haptisches Feedback während Sitzungen. Es werden keine Daten erfasst.</li>
+          <li><strong style="color:#d0c8ff">Körperliche Aktivität</strong> — optional und standardmäßig aus. Wenn du die Erfassung der Schlafdauer aktivierst, schätzt Google Play services, wann du einschläfst und aufwachst. Auf dem Gerät wird nur die resultierende Dauer in Minuten gespeichert, zusammen mit der zugehörigen Sitzung. Es wird nichts übertragen, und beim Ausschalten der Einstellung stoppt die Erfassung sofort.</li>
         </ul>
       </div>
       <hr>
